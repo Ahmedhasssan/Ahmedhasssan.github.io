@@ -1,0 +1,3 @@
+# Private files: never upload
+*.tex
+.DS_Store
